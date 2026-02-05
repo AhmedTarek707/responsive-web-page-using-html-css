@@ -1,0 +1,82 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body
+{
+    font-family: "segio ui light";
+}
+.container
+{
+    
+}
+.item
+{
+    width: 25%;
+    background-color: transparent;
+    padding: 15px;
+    float: left;
+}
+.item img
+{
+    width: 100%;
+}
+.layer
+{
+    width: 100%;
+    background-color:rgb(48, 122, 122) ;
+    padding:15px ;
+    position: relative;
+    overflow: hidden;
+    color: white;
+    border: 3px solid #070202;
+}
+.layer2 /*layer for applaying transition*/
+{
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    transition: opacity 2s;
+    
+}
+.layer h1, p
+{
+    padding: 3px;
+}
+.layer:hover .layer2
+{
+    opacity: 1;
+}
+@media (max-width: 1149px) and (min-width: 822px)
+{
+    .item
+    {
+        width: 33.333%;
+    }  
+}
+@media (max-width: 821px) and (min-width: 700px)
+{
+    .item
+    {
+        width: 50%;
+
+    }  
+   
+}
+@media (max-width: 699px)
+{
+    .item
+    {
+        width: 100%;
+    }  
+     .layer
+    {
+        color: chartreuse;
+    }
+}
